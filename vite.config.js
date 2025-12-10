@@ -2,7 +2,7 @@
  * @type {import('vite').UserConfig}
  */
 export default {
-  base: "/minecraft/",
+  base: "/",
   build: {
     sourcemap: true,
   },
