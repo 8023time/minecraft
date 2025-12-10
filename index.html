@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/avatar.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minecraft</title>
+  <link rel="stylesheet" href="./src//style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="info">
+    <div id="info-player-position"></div>
+  </div>
+  <div id="toolbar-container">
+    <div id="toolbar">
+      <img class="toolbar-icon" id="toolbar-1" src="textures/grass.png"></img>
+      <img class="toolbar-icon" id="toolbar-2" src="textures/dirt.png"></img>
+      <img class="toolbar-icon" id="toolbar-3" src="textures/stone.png"></img>
+      <img class="toolbar-icon" id="toolbar-4" src="textures/coal_ore.png"></img>
+      <img class="toolbar-icon" id="toolbar-5" src="textures/iron_ore.png"></img>
+      <img class="toolbar-icon" id="toolbar-6" src="textures/tree_top.png"></img>
+      <img class="toolbar-icon" id="toolbar-7" src="textures/leaves.png"></img>
+      <img class="toolbar-icon" id="toolbar-8" src="textures/sand.png"></img>
+      <img class="toolbar-icon selected" id="toolbar-0" src="textures/pickaxe.png"></img>
+    </div>
+  </div>
+  <div id="overlay">
+    <div id="instructions">
+      <h1>Minecraft</h1>
+      WASD - 移动<br>
+      SHIFT - 冲刺<br>
+      空格键 - 跳跃<br>
+      R - 重置视角<br>
+      U - 切换界面显示<br>
+      0 - 镐子<br>
+      1-8 - 选择方块<br>
+      F1 - 保存游戏<br>
+      F2 - 载入游戏<br>
+      F10 - 调试摄像机<br>
+      <br>
+      <h2>按任意键开始游戏</h2>
+    </div>
+  </div>
+  <div id="status"></div>
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
